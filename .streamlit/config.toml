@@ -7,8 +7,6 @@ font = "sans serif"
 
 [server]
 headless = true
-port = 8503
-
 maxUploadSize = 5
 
 [browser]
