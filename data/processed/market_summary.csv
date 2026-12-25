@@ -1,0 +1,6 @@
+asset_key,asset_name,ticker,cagr,ann_mean_return,ann_volatility,sharpe_ratio,max_drawdown,best_month,worst_month,skewness,excess_kurtosis,expense_ratio,dividend_yield
+equities,Equities,SPY,0.08178,0.09326,0.16949,0.449,-0.5503,0.14522,-0.14151,-0.314,0.541,0.0009,0.015
+fixed_income,Fixed Income,AGG,0.03256,0.0337,0.05698,0.292,-0.18118,0.04922,-0.05228,-0.32,0.993,0.0004,0.042
+gold,Gold,GLD,0.08465,0.09289,0.15159,0.5,-0.38149,0.116,-0.10786,0.091,-0.387,0.004,0.0
+cash,Cash & T-Bills,SHV,0.01765,0.01753,0.00622,0.07,-0.00579,0.00631,-0.00163,0.538,-0.693,0.0015,0.036
+alternatives,Alternatives (REITs),VNQ,0.04209,0.06607,0.22015,0.222,-0.62892,0.16412,-0.25,-0.559,1.309,0.0012,0.038

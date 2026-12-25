@@ -1,0 +1,1 @@
+Curated Historical-Regime Dataset (Jan 2005 – Dec 2025, 252 months). Calibrated to real macro episodes (2008 GFC, 2011 Debt Crisis, 2020 COVID-19, 2022 Rate Shock) with realistic cross-asset correlations, volatility regimes, CPI inflation, and T-bill rates. Run `python -m src.data_pipeline --live` with internet access to pull live Yahoo Finance data.
